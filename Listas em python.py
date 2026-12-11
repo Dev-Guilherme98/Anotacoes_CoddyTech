@@ -24,10 +24,10 @@ sort(): #ordena a lista em ordem crescente
 clear(): #remove todos os elementos da lista
 
 #exemplos:
-my_list = ['a', 'b', 'c', 'd']
-my_list.append('e') #['a', 'b', 'c', 'd', 'e']
-my_list.reverse() #['e', 'd', 'c', 'b', 'a']
-my_list.pop(1) #remove 'd' -> ['e', 'c', 'b', 'a']
-my_list.sort() #['a', 'c', 'd', 'e', 'b']
+my_list = [1, 2, 3, 4]
+my_list.append(5) #[1, 2, 3, 4, 5]
+my_list.reverse() #[5, 4, 3, 2, 1]
+my_list.pop(1) #remove 4 -> [5, 3, 2, 1]
+my_list.sort() #[1, 2, 3, 4, 5] ordena em ordem crescente
 my_list.clear() #[]
 
