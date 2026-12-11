@@ -10,3 +10,9 @@ def sum_elements(lst):
     for i in range(len(lst)): #percorre os índices da lista
         total += lst[i] #soma o elemento da posição i
     print(total) #mostra o resultado na tela
+
+#3. Modificação de elementos em listas: para modificar um elemento específico em uma lista, use seu índice:
+my_list = ['a', 'b', 'c'] #lista de elementos char
+my_list[1] = 'x' #modificação do elemento 'b', na posição 1, para 'x'
+print(my_list)  #saída esperada: ['a', 'x', 'c']
+
