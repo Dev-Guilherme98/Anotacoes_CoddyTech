@@ -1,6 +1,6 @@
 #Tuplas em Python:
 
-#1. Definição: estrutura de dados imutável (somente leitura) Criadas usando parênteses (). Acesse os elementos de um tupla usando indexação, incluindo indexação negativa:
+#1. Definição: estrutura de dados imutável (somente leitura) Criadas usando parênteses (), embora sejam opcionais. Acesse os elementos de um tupla usando indexação positiva ou negativa:
 #índice positivo: 0, 1, 2, 3.
 #índice negativo: -4, -3, -2, -1
 
