@@ -58,3 +58,31 @@ for n in range(10):
     if n == 5:
         break #encerra o laço
     print(n) #0, 1, 3, 4
+
+#10. O método split() divide uma string em uma lista de substrings com base em um delimitador.
+
+#Divisão por espaços em branco:
+text = "apple banana cherry"
+fruits = text.split()
+print(fruits)
+#['apple', 'banana', 'cherry']
+
+#Divisão usando um delimitador específico:
+data = "john,25,new york"
+data = data.split(',')
+print(data)
+# ['john', '25', 'new york']
+
+#11. O método join() combina os elementos de um iterável em uma única string. Ele é chamado na string separadora (o texto colocado entre os itens) e recebe a lista como argumento: separator.join(list).
+
+#Junção básica:
+words = ['Hello', 'World', 'Python']
+text = ' '.join(words)
+print(text)
+# "Hello World Python"
+
+#Junção com um separador diferente:
+fruits = ['apple', 'banana', 'cherry']
+line = ','.join(fruits)
+print(line)
+# "apple,banana,cherry"
