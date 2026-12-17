@@ -31,3 +31,20 @@ my_list.pop(1) #remove 4 -> [5, 3, 2, 1]
 my_list.sort() #[1, 2, 3, 4, 5] ordena em ordem crescente
 my_list.clear() #[]
 
+#5. Tupla: uma tupla é uma coleção ordenada e imutável (somente leitura) de elementos. Ao contrário das listas, depois de criadas, as tuplas não podem ser modificadas.
+#Crie uma tupla com parênteses:
+fruits = ("apple", "banana", "cherry")
+
+#Você também pode criar uma tupla sem parênteses:
+colors = "red", "green", "blue"
+
+#Acesse os elementos da tupla usando indexação (assim como nas listas):
+first_fruit = fruits[0]  # "apple"
+Lembre-se: tuplas são imutáveis, então você não pode modificar os elementos:
+
+# Isso causará um erro
+# fruits[0] = "orange"
+Uma tupla com um único elemento precisa de uma vírgula no final:
+
+single_item = ("apple",)  # Isso é uma tupla
+not_a_tuple = ("apple")   # Isso é uma string
